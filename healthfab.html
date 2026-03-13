@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HealthFab</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f2f7f7;
+}
+
+header{
+background:#0f766e;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#134e4a;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:40px;
+}
+
+.container{
+display:flex;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+width:300px;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.pricing{
+background:#e6fffa;
+padding:30px;
+text-align:center;
+}
+
+button{
+background:#0f766e;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+background:#134e4a;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>HealthFab</h1>
+<p>Affordable ENT & Physiotherapy Help</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section>
+<h2>Welcome to HealthFab</h2>
+<p>
+HealthFab is a platform where people can ask for medical guidance related to
+ENT (Ear, Nose, Throat) and Physiotherapy problems. Our aim is to make
+health advice affordable and accessible for everyone.
+</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+
+<div class="container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588776814546-ec7e7a8d70f4">
+<h3>ENT Help</h3>
+<p>
+Get guidance for ear pain, throat infection, sinus issues and more.
+Our specialists provide simple explanations and advice.
+</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580281657521-ef0c6c54f6d7">
+<h3>Physiotherapy</h3>
+<p>
+Support for back pain, muscle injury, posture problems
+and rehabilitation exercises with expert suggestions.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="pricing" class="pricing">
+<h2>Pricing</h2>
+
+<p><b>First 2 Consultations:</b> Free / Very Low Cost</p>
+<p><b>Regular Checkups:</b> Premium Membership</p>
+
+<button>Get Help</button>
+
+</section>
+
+<section id="contact">
+<h2>Ask For Help</h2>
+
+<form>
+<label>Name</label><br>
+<input type="text" required><br><br>
+
+<label>Email</label><br>
+<input type="email" required><br><br>
+
+<label>Your Problem</label><br>
+<textarea rows="4"></textarea><br><br>
+
+<button type="submit">Submit Request</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 HealthFab | Affordable Healthcare Support</p>
+</footer>
+
+</body>
+</html>
